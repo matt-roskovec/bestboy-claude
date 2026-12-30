@@ -16,8 +16,8 @@ description: Share a Bestboy wishlist, open or follow someone else's, reserve a 
 ## The user's own lists
 
 - `share_wishlist` returns the link of a list that is already public. It does not publish anything.
-- **Publishing** (`update_wishlist` with `is_public: true`) only asks: the user approves it in the Bestboy app under Settings > Connect AI, then the list gets a fresh link. Say plainly that anyone with the link will see the list. Do not claim it is done; check with `get_action_status`.
-- **Collaborators.** `invite_wishlist_collaborator` also only asks for approval in the app before any email goes out. Confirm the exact email address first. A collaborator can edit everything on the list except deleting it. `list_wishlist_collaborators` shows who is in; `remove_wishlist_collaborator` needs a clear yes.
+- **Publishing** (`update_wishlist` with `is_public: true`) takes effect right away and returns `shareUrl`; a list that was private gets a new link. Do it only when the user asks, and say plainly that anyone with the link will see the list.
+- **Collaborators.** `invite_wishlist_collaborator` sends the email right away. Confirm the exact email address first. `get_action_status` only looks up requests that were held for approval earlier. A collaborator can edit everything on the list except deleting it. `list_wishlist_collaborators` shows who is in; `remove_wishlist_collaborator` needs a clear yes.
 - **Invites that are still waiting** are in `list_wishlist_invites`. `revoke_wishlist_invite` cancels one; ask first.
 - **Followers.** `list_wishlist_followers` shows who follows a list. `remove_wishlist_follower` removes someone after a clear yes. The share link still opens for them; if the user wants that to stop, the list has to be made private.
 - An archived list can't be published until it is unarchived with `set_wishlist_archived`.

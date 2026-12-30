@@ -26,4 +26,4 @@ Gift ideas are private to the user. Never suggest sharing them with the recipien
 
 If the person has a public Bestboy wishlist, its share link shows what they actually asked for (see the share-and-reserve skill). Prefer that over guessing.
 
-Always ask before deleting anything, releasing a reservation, publishing a list or inviting someone. Publishing and invites are only requests: the user approves them in the Bestboy app.
+Always ask before deleting anything, releasing a reservation or inviting someone. Publish a list only when the user asks; it takes effect right away. Invites are sent right away, so confirm the email address first.

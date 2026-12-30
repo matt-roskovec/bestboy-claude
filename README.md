@@ -24,7 +24,7 @@ When you save a link, Bestboy's server reads that page to fill in the title, pho
 
 ## You stay in charge
 
-When you connect, you choose **View and edit** or **View only**. Publishing a list and inviting a collaborator always need your approval in the Bestboy app. Deleted wishes, lists and people go to Trash for 30 days. You can disconnect any time in Bestboy under Settings > Connect AI.
+When you connect, you choose **View and edit** or **View only**. A list is shared only when you ask for it. An invite is sent after you confirm the email address in chat. Deleted wishes, lists and people go to Trash for 30 days. You can disconnect any time in Bestboy under Settings > Connect AI.
 
 - Docs: https://bestboy.app/docs/mcp
 - Privacy: https://bestboy.app/privacy

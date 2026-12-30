@@ -15,7 +15,7 @@ Bestboy keeps two different things apart. Get this right before calling any tool
 1. If the request does not make the recipient clear ("add a new bike", "save this link"), ask: for you, or for someone else?
 2. **For someone else:** call `add_gift_idea` with `personName` set to the name or relationship they said ("Penny", "my sister"). Bestboy finds the person, so don't list their people first. If several people match, ask which one. If nobody matches, offer to add them with `add_person` and wait for a yes. Never fall back to `add_wish` for someone else's gift.
 3. **For the user:** if they named a list, find it with `list_my_wishlists`, ignoring case and accents. If it does not exist, show their lists and ask whether to use one or create a list with that name (`create_wishlist`). If they did not choose a destination, offer their lists or saving without a list. Only use `link_wish_to_list` to put a gift idea on an ordinary wishlist at the user's request.
-4. **Several items:** ask any shared question once. Use `generate_wishlist` when the user asks to turn pasted item names or links into a new list. If the user also asks to publish it, check the approval with `get_action_status` after they approve it in Bestboy.
+4. **Several items:** ask any shared question once. Use `generate_wishlist` when the user asks to turn pasted item names or links into a new list. If the user also asks to share it, set `isPublic` and give them the returned `shareUrl`.
 
 ## Let Bestboy fill in the details
 
