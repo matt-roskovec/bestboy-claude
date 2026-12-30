@@ -8,7 +8,7 @@ description: Share a Bestboy wishlist, open or follow someone else's, reserve a 
 ## Someone else's list
 
 - Open a Bestboy share link with `get_shared_wishlist`, not by browsing to the page. It shows what any visitor sees: received gifts are hidden, and so are reserved ones when the owner chose that.
-- `follow_wishlist` adds it to the user's Following. Pass the share link the user gave as `shareToken`, not a list ID. `list_followed_wishlists` and `unfollow_wishlist` manage that (ask before unfollowing).
+- `follow_wishlist` adds it to the user's Following. Pass it the share link the user gave, not a list ID. `list_followed_wishlists` and `unfollow_wishlist` manage that (ask before unfollowing).
 - **Reserving.** Use `reserve_wish` after the user asks to reserve a specific available gift. If the gift is unclear, ask which one. When you confirm it, tell them it can only be undone from this conversation.
 - **Undoing.** Ask for confirmation, then call `unreserve_wish` with the `sessionId` that `reserve_wish` returned. Keep that value for the rest of the conversation and out of your replies. If you no longer have it, say the reservation can't be undone from this chat.
 - Never try to find out or guess who reserved a gift, and do not reveal reserved status the list hides.

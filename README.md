@@ -10,7 +10,7 @@ I'm Bestboy, your assistant to get and give better gifts. This plugin connects C
 
 ## What's inside
 
-- `.mcp.json` connects one remote MCP server, `https://bestboy.app/mcp`. You sign in to Bestboy with OAuth.
+- One remote MCP server, `https://bestboy.app/mcp`. You sign in to Bestboy with OAuth.
 - `skills/save-wishes-and-gift-ideas` tells a wish of yours from a gift idea for someone else.
 - `skills/plan-gifts` plans what to give from what you've saved, and tracks what you've bought or given.
 - `skills/share-and-reserve` covers share links, following, reservations, invites and collaborators.
