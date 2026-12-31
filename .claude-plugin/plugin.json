@@ -1,14 +1,13 @@
 {
   "name": "bestboy",
   "displayName": "Bestboy — Wishlists & Gifts",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "description": "Manage your Bestboy wishlists and private gift ideas by just asking: save wishes from a link, plan gifts per person, share and follow lists, and reserve gifts anonymously.",
   "author": {
     "name": "House of MA s.r.o.",
     "email": "yo@bestboy.app",
     "url": "https://bestboy.app"
   },
-  "icon": "./assets/icon.png",
   "homepage": "https://bestboy.app/docs/mcp",
   "supportUrl": "https://bestboy.app/help",
   "privacyPolicyUrl": "https://bestboy.app/privacy",
